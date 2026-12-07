@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Original assignment: Cameron Green — main menu, validation, and integration.
+# Team assignment: Cameron Green (menu and integration).
 script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd) || exit 1
 source "$script_dir/length_weight.sh" || exit 1
 source "$script_dir/temperature_volume.sh" || exit 1

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Original assignment: Micheal Zito — length and weight conversions.
+# Team assignment: Micheal Zito (length and weight).
 
-# Length factors are expressed in metres.
+# Length factors use metres.
 length_factor() {
     case "$1" in
         m) printf 1 ;;
@@ -13,7 +13,7 @@ length_factor() {
     esac
 }
 
-# Weight factors are expressed in kilograms.
+# Weight factors use kilograms.
 weight_factor() {
     case "$1" in
         kg) printf 1 ;;
@@ -23,7 +23,7 @@ weight_factor() {
     esac
 }
 
-# Convert through the base unit using decimal arithmetic.
+# Use the two unit factors to convert the value.
 scale_value() {
     LC_ALL=C awk -v value="$1" -v from="$2" -v to="$3" \
         'BEGIN { printf "%.10g\n", (value + 0) * (from / to) }'

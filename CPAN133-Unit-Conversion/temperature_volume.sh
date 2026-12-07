@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Original assignment: Joseph Filippazzo — temperature and volume conversions.
+# Team assignment: Joseph Filippazzo (temperature and volume).
 
-# Volume factors are in litres. Cup and gallon are US customary units.
+# Volume factors use litres. Cups and gallons are US units.
 volume_factor() {
     case "$1" in
         ml) printf 0.001 ;;

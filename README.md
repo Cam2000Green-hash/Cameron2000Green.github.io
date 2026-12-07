@@ -1,22 +1,22 @@
-# Cameron2000Green.github.io
+# CPAN133 Unit Conversion Tool
 
-# Project title
+This Bash program converts length, weight, temperature, and volume.
 
-Unit conversion tool
+## Run it
 
-## installation
+Open the project folder in Bash and run:
 
-steps to install and run the project.
+```bash
+cd CPAN133-Unit-Conversion
+bash convert.sh
+```
 
-## Usage
+Choose a category, enter a number, then enter the two unit codes. Enter `0` to quit.
 
-Examples on how to use the project
+[See the unit codes, examples, and tests](CPAN133-Unit-Conversion/README.md).
 
-### Authors
+## Team assignments
 
-- Names
-- Cameron Green, Joseph Filippazzo & Micheal Zito
-
-## Bash implementation
-
-[Installation, usage examples and tests](CPAN133-Unit-Conversion/README.md)
+- Cameron Green (team lead) — menu and integration
+- Micheal Zito — length and weight
+- Joseph Filippazzo — temperature and volume
